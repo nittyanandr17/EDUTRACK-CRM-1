@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EduTrack CRM</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>EDUTRACK CRM</h2>
+
+    <ul>
+        <li>Dashboard</li>
+        <li>Students</li>
+        <li>Leads</li>
+        <li>Applications</li>
+        <li>Universities</li>
+        <li>Visa Tracking</li>
+        <li>Payments</li>
+        <li>Analytics</li>
+    </ul>
+</div>
+
+<div class="main">
+    <div class="topbar">
+        <h1>EduTrack Education Solution</h1>
+        <button>Admin Panel</button>
+    </div>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Total Students</h3>
+            <p>1248</p>
+        </div>
+
+        <div class="card">
+            <h3>Applications</h3>
+            <p>856</p>
+        </div>
+
+        <div class="card">
+            <h3>Revenue</h3>
+            <p>₹28.45L</p>
+        </div>
+    </div>
+
+    <div class="panel">
+        <h2>Recent Applications</h2>
+
+        <table>
+            <tr>
+                <th>Student</th>
+                <th>Country</th>
+                <th>Status</th>
+            </tr>
+
+            <tr>
+                <td>Rahul Sharma</td>
+                <td>Canada</td>
+                <td class="success">Offer Received</td>
+            </tr>
+
+            <tr>
+                <td>Priya Patel</td>
+                <td>UK</td>
+                <td class="pending">In Process</td>
+            </tr>
+        </table>
+    </div>
+</div>
+
+</body>
+</html>
